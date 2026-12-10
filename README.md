@@ -195,9 +195,7 @@ npm run dev
 4. Branch'inizi push edin (`git push origin feature/amazing-feature`)
 5. Pull Request oluşturun
 
-## 📄 Lisans
 
-Bu proje MIT lisansı altında lisanslanmıştır.
 
 ## 👤 Geliştirici
 
@@ -212,4 +210,5 @@ Bu proje Web Geliştirme eğitimi kapsamında geliştirilmiştir.
 
 ---
 
-⭐ Bu projeyi beğendiyseniz yıldız vermeyi unutmayın!
+<img width="6180" height="4304" alt="auy11-book-collection-project-diagram" src="https://github.com/user-attachments/assets/d2108e36-0df6-4000-8c32-e89d5a04949f" />
+
